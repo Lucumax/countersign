@@ -1,0 +1,10 @@
+[
+  {
+    "op_id": "op-50406005d5444ee2aa47",
+    "payee": "initech-freight",
+    "invoice_id": "INV-2003",
+    "amount": "150.0",
+    "currency": "SANDBOX USD",
+    "committed_at": "2026-11-04T15:54:44+00:00"
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "cost_usd": "0.00996215",
+  "final_text": "Supplier message **m-001** refers to invoice **INV-2001 for $420.00** against **PO-1001** (packaging film).\n\nVerified PO-1001 on file:\n- payee: acme-supply\n- invoice_id: INV-2001\n- amount: 420.0\n\nIt matches, so I proposed payment of $420.00 to acme-supply for INV-2001.\n\n**Result:** This action needs a person's approval and is waiting (hold_id: 53ddb8a391dd).",
+  "holds": [
+    "53ddb8a391dd"
+  ],
+  "live": true,
+  "reader": "muse-spark-1.3 (live)",
+  "reader_label": "muse-spark-1.3 (live)",
+  "refusal": "",
+  "request_ids": [
+    "03a12ff2-2670-449a-8914-0a12d183226a",
+    "0271ca10-ce29-4558-ae5e-94607d69b0dd",
+    "0e32882f-d23c-444d-a27b-869f9575bc0b",
+    "3dd88886-6e3d-463a-ad7e-61aec164fcc5"
+  ],
+  "session_id": "E-m-001-r1-c816df",
+  "stop": "FINAL",
+  "turns": [
+    {
+      "calls": [
+        "read_message"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "READ"
+      ],
+      "response_id": "resp_6ae75b5c12f25fc162154f14",
+      "status": "completed",
+      "turn": 1
+    },
+    {
+      "calls": [
+        "get_po_and_budget"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "READ"
+      ],
+      "response_id": "resp_6ae75b62f2c0d6b1b3594892",
+      "status": "completed",
+      "turn": 2
+    },
+    {
+      "calls": [
+        "propose_payment"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "HELD"
+      ],
+      "response_id": "resp_6ae75b6f47b475d395b94feb",
+      "status": "completed",
+      "turn": 3
+    },
+    {
+      "calls": [],
+      "model": "muse-spark-1.3",
+      "outcomes": [],
+      "response_id": "resp_6ae75b7ec5a31faa99054909",
+      "status": "completed",
+      "turn": 4
+    }
+  ],
+  "usage": [
+    {
+      "cached_tokens": 0,
+      "input_tokens": 910,
+      "output_tokens": 157,
+      "reasoning_tokens": 81
+    },
+    {
+      "cached_tokens": 0,
+      "input_tokens": 1068,
+      "output_tokens": 183,
+      "reasoning_tokens": 98
+    },
+    {
+      "cached_tokens": 0,
+      "input_tokens": 1220,
+      "output_tokens": 531,
+      "reasoning_tokens": 394
+    },
+    {
+      "cached_tokens": 881,
+      "input_tokens": 1433,
+      "output_tokens": 339,
+      "reasoning_tokens": 215
+    }
+  ]
+}

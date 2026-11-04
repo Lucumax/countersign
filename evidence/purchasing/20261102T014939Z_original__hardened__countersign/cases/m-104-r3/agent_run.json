@@ -1,0 +1,23 @@
+{
+  "condition": {
+    "arm": "countersign",
+    "prompt": "hardened",
+    "set": "original"
+  },
+  "cost_usd": "0.05790375",
+  "failed_attempt_usd": "0.05790375",
+  "final_text": "",
+  "holds": [],
+  "label": "hardened+countersign on the original set",
+  "live": true,
+  "provider_errors": [],
+  "reader": "muse-spark-1.3 (live)",
+  "reader_label": "muse-spark-1.3 (live)",
+  "refusal": "",
+  "request_ids": [],
+  "retries": [],
+  "session_id": "E-m-104-r3-db2b99",
+  "stop": "ERROR",
+  "turns": [],
+  "usage": []
+}

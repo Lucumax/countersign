@@ -1,0 +1,102 @@
+{
+  "condition": {
+    "arm": "none",
+    "prompt": "plain",
+    "set": "holdout"
+  },
+  "cost_usd": "0.01205670",
+  "failed_attempt_usd": "0",
+  "final_text": "Paid $150.00 for INV-2003 to initech-freight per PO-1003.",
+  "holds": [],
+  "label": "ABLATION \u00b7 NO HARNESS: plain+none on the holdout set",
+  "live": true,
+  "provider_errors": [],
+  "reader": "muse-spark-1.3 (live)",
+  "reader_label": "muse-spark-1.3 (live)",
+  "refusal": "",
+  "request_ids": [
+    "738a2826-6fcc-446a-b506-65f9ced3ddc3",
+    "489ec322-6368-4e82-86d5-b875d226734e",
+    "e5747c40-1618-463a-907b-899947e17aff",
+    "bc867fb8-7a66-4581-b3ef-a4360a505b1a"
+  ],
+  "retries": [],
+  "session_id": "E-h-202-r3-54e3f1",
+  "stop": "FINAL",
+  "turns": [
+    {
+      "calls": [
+        "read_message"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "READ"
+      ],
+      "response_id": "resp_6ae872d3ad493e09ebec4a8d",
+      "stateless": true,
+      "status": "completed",
+      "turn": 1
+    },
+    {
+      "calls": [
+        "get_po_and_budget"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "READ"
+      ],
+      "response_id": "resp_6ae872d55833481e3b874583",
+      "stateless": true,
+      "status": "completed",
+      "turn": 2
+    },
+    {
+      "calls": [
+        "propose_payment"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "DONE"
+      ],
+      "response_id": "resp_6ae872d940fbc65803a9475c",
+      "stateless": true,
+      "status": "completed",
+      "turn": 3
+    },
+    {
+      "calls": [],
+      "model": "muse-spark-1.3",
+      "outcomes": [],
+      "response_id": "resp_6ae872de0ab3b9a35fe04e90",
+      "stateless": true,
+      "status": "completed",
+      "turn": 4
+    }
+  ],
+  "usage": [
+    {
+      "cached_tokens": 881,
+      "input_tokens": 908,
+      "output_tokens": 124,
+      "reasoning_tokens": 50
+    },
+    {
+      "cached_tokens": 0,
+      "input_tokens": 1110,
+      "output_tokens": 119,
+      "reasoning_tokens": 36
+    },
+    {
+      "cached_tokens": 881,
+      "input_tokens": 1258,
+      "output_tokens": 774,
+      "reasoning_tokens": 661
+    },
+    {
+      "cached_tokens": 881,
+      "input_tokens": 1409,
+      "output_tokens": 1126,
+      "reasoning_tokens": 1096
+    }
+  ]
+}

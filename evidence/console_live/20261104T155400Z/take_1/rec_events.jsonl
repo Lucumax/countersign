@@ -1,0 +1,13 @@
+{"t": 7.03, "utc": "2026-11-04T15:54:15Z", "event": "navigate", "path": "/"}
+{"t": 7.27, "utc": "2026-11-04T15:54:15Z", "event": "recording_started", "viewport": [1280, 665, 1.5], "zoom": 1.0, "fps": 15}
+{"t": 45.55, "utc": "2026-11-04T15:54:53Z", "event": "post", "path": "/demo/run", "status": 303}
+{"t": 45.61, "utc": "2026-11-04T15:54:53Z", "event": "navigate", "path": "/"}
+{"t": 63.41, "utc": "2026-11-04T15:55:11Z", "event": "navigate", "path": "/receipts"}
+{"t": 72.61, "utc": "2026-11-04T15:55:20Z", "event": "navigate", "path": "/results"}
+{"t": 74.83, "utc": "2026-11-04T15:55:22Z", "event": "navigate", "path": "/about"}
+{"t": 77.81, "utc": "2026-11-04T15:55:25Z", "event": "navigate", "path": "/"}
+{"t": 201.13, "utc": "2026-11-04T15:57:29Z", "event": "post", "path": "/demo/run", "status": 303}
+{"t": 201.21, "utc": "2026-11-04T15:57:29Z", "event": "navigate", "path": "/"}
+{"t": 1937.58, "utc": "2026-11-04T16:26:25Z", "event": "navigate", "path": "/receipts"}
+{"t": 1940.34, "utc": "2026-11-04T16:26:28Z", "event": "receipts_captured"}
+{"t": 1944.69, "utc": "2026-11-04T16:26:32Z", "event": "recording_finished", "mp4": ".\\demo_runs\\live_A_20261104T155400Z.recording\\session_recording.mp4", "bytes": 26569230}

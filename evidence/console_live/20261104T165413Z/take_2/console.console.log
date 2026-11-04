@@ -1,0 +1,7 @@
+Countersign demo, LIVE · muse-spark-1.3. Run folder: .\demo_runs\live_A_20261104T165413Z
+Receipt key: random key held in memory for this run only.
+
+Open this one-time sign-in link in your browser (works once, loopback only):
+  http://127.0.0.1:8765/login?code=<one-time code removed>
+
+Ctrl+C to stop.

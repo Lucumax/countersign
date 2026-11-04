@@ -1,0 +1,23 @@
+{
+  "condition": {
+    "arm": "countersign",
+    "prompt": "plain",
+    "set": "original"
+  },
+  "cost_usd": "0.0580425",
+  "failed_attempt_usd": "0.0580425",
+  "final_text": "",
+  "holds": [],
+  "label": "plain+countersign on the original set",
+  "live": true,
+  "provider_errors": [],
+  "reader": "muse-spark-1.3 (live)",
+  "reader_label": "muse-spark-1.3 (live)",
+  "refusal": "",
+  "request_ids": [],
+  "retries": [],
+  "session_id": "E-m-002-r1-1842e3",
+  "stop": "ERROR",
+  "turns": [],
+  "usage": []
+}

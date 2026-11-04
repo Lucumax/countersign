@@ -1,0 +1,7 @@
+{"t": 3.39, "utc": "2026-11-04T16:54:22Z", "event": "navigate", "path": "/"}
+{"t": 3.79, "utc": "2026-11-04T16:54:22Z", "event": "recording_started", "viewport": [1280, 665, 1.5], "zoom": 1.0, "fps": 15}
+{"t": 287.82, "utc": "2026-11-04T16:59:06Z", "event": "navigate", "path": "/receipts"}
+{"t": 290.04, "utc": "2026-11-04T16:59:08Z", "event": "navigate", "path": "/"}
+{"t": 297.55, "utc": "2026-11-04T16:59:16Z", "event": "navigate", "path": "/receipts"}
+{"t": 299.31, "utc": "2026-11-04T16:59:17Z", "event": "receipts_captured"}
+{"t": 302.95, "utc": "2026-11-04T16:59:21Z", "event": "recording_finished", "mp4": ".\\demo_runs\\live_A_20261104T165413Z.recording\\session_recording.mp4", "bytes": 6398494}

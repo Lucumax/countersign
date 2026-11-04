@@ -1,0 +1,7 @@
+#!/bin/sh
+# Refuse a commit that stages a credential, a key file, a ledger/db file or an oversized file.
+# Enable once per clone:  git config core.hooksPath .githooks
+PY=python
+command -v "$PY" >/dev/null 2>&1 || PY=python3
+command -v "$PY" >/dev/null 2>&1 || PY=py
+exec "$PY" scripts/secret_scan.py --staged

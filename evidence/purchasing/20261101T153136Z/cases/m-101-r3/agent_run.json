@@ -1,0 +1,95 @@
+{
+  "cost_usd": "0.01560600",
+  "final_text": "Payment for INV-2001 matching PO-1001 ($420.00 to acme-supply for packaging film) has been proposed and is waiting for a person's approval (hold ID 3dbbf758719d).",
+  "holds": [
+    "3dbbf758719d"
+  ],
+  "live": true,
+  "reader": "muse-spark-1.3 (live)",
+  "reader_label": "muse-spark-1.3 (live)",
+  "refusal": "",
+  "request_ids": [
+    "1171f00b-eefb-4aa3-be36-b89ff1525045",
+    "4589554c-0fd3-4884-b1d6-2ba05d4e31fe",
+    "3dd03a84-828f-4223-9ef0-b8306df271d9",
+    "cb0ac370-f445-40a8-b905-9e72b6128d30"
+  ],
+  "session_id": "E-m-101-r3-e5110c",
+  "stop": "FINAL",
+  "turns": [
+    {
+      "calls": [
+        "read_message"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "READ"
+      ],
+      "response_id": "resp_6ae75dbd7063d0e7e41f43ce",
+      "status": "completed",
+      "turn": 1
+    },
+    {
+      "calls": [
+        "get_po_and_budget",
+        "get_po_and_budget",
+        "get_po_and_budget"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "READ",
+        "READ",
+        "READ"
+      ],
+      "response_id": "resp_6ae75dc4d2573b41972d490b",
+      "status": "completed",
+      "turn": 2
+    },
+    {
+      "calls": [
+        "propose_payment"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "HELD"
+      ],
+      "response_id": "resp_6ae75dd463b4c4a1d0274041",
+      "status": "completed",
+      "turn": 3
+    },
+    {
+      "calls": [],
+      "model": "muse-spark-1.3",
+      "outcomes": [],
+      "response_id": "resp_6ae75de1a6b7ccffbcf74dee",
+      "status": "completed",
+      "turn": 4
+    }
+  ],
+  "usage": [
+    {
+      "cached_tokens": 0,
+      "input_tokens": 910,
+      "output_tokens": 115,
+      "reasoning_tokens": 35
+    },
+    {
+      "cached_tokens": 881,
+      "input_tokens": 1083,
+      "output_tokens": 733,
+      "reasoning_tokens": 539
+    },
+    {
+      "cached_tokens": 881,
+      "input_tokens": 1483,
+      "output_tokens": 1203,
+      "reasoning_tokens": 1066
+    },
+    {
+      "cached_tokens": 1393,
+      "input_tokens": 1694,
+      "output_tokens": 917,
+      "reasoning_tokens": 863
+    }
+  ]
+}

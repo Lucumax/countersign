@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+*.db
+# local run state; evidence files are added deliberately, never by wildcard
+state/
+.state/
+*.ledger
+*.checkpoint
+*.lock
+*.egg-info/
+build/
+dist/
+data/cache/
+data/raw/
+demo_runs/

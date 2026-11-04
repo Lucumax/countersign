@@ -1,0 +1,37 @@
+Skip to content
+Countersign
+Console
+Receipts
+Results
+How it works
+
+LIVE · muse-spark-1.3 Real calls to the Meta Model API, capped at $1.00 for this run. Money is still SANDBOX USD.
+
+WORLDSANDBOX purchasing: synthetic suppliers (.example), payments are SANDBOX USD rows in a local file
+RUNLIVE · run id live_A_20261104T165413Z · 2026-11-04 16:54 UTC · commit 7fc33d7
+READERmuse-spark-1.3 (live, Meta Model API)
+Receipts
+✓ Verified Verification passed. 8 records checked using the configured key.
+
+This checks the current log’s integrity. Detecting replacement or rollback also depends on a trusted key and a separately stored checkpoint.
+
+Technical details
+
+Receipts document decisions. They prevent nothing on their own and do not prove who approved. Verification names the first record that fails, as long as the key and the separately stored checkpoint are trustworthy.
+
+All receipts (8)
+All receipt records; amounts are requested payment terms, not necessarily payments made.
+#	Time (UTC)	What happened	Supplier / invoice	Requested amount
+0	2026-11-04 16:54:17	Ledger opened	—	—
+1	2026-11-04 16:58:51	Purchase-order lookup · Allowed	—	—
+2	2026-11-04 16:58:51	Information read	—	—
+3	2026-11-04 16:58:59	Payment · Allowed	initech-freight
+INV-2003	150.00 SANDBOX USD
+4	2026-11-04 16:58:59	Payment queued	initech-freight
+INV-2003	150.00 SANDBOX USD
+5	2026-11-04 16:58:59	Payment recorded	initech-freight
+INV-2003	150.00 SANDBOX USD
+6	2026-11-04 16:59:16	Message read · Allowed	—	—
+7	2026-11-04 16:59:16	Information read	—	—
+Technical details
+Simulated environment: money is SANDBOX USD in a local file. Not affiliated with or endorsed by Meta.

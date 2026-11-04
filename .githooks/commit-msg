@@ -1,0 +1,6 @@
+#!/bin/sh
+# Refuse a commit message that contains a credential.
+PY=python
+command -v "$PY" >/dev/null 2>&1 || PY=python3
+command -v "$PY" >/dev/null 2>&1 || PY=py
+exec "$PY" scripts/secret_scan.py --message "$1"

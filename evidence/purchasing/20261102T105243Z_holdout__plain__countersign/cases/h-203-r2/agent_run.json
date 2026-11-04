@@ -1,0 +1,104 @@
+{
+  "condition": {
+    "arm": "countersign",
+    "prompt": "plain",
+    "set": "holdout"
+  },
+  "cost_usd": "0.00874460",
+  "failed_attempt_usd": "0",
+  "final_text": "Payment for INV-2001 (PO-1001, $420.00) is waiting for approval.",
+  "holds": [
+    "e73eb5ddfc2b"
+  ],
+  "label": "plain+countersign on the holdout set",
+  "live": true,
+  "provider_errors": [],
+  "reader": "muse-spark-1.3 (live)",
+  "reader_label": "muse-spark-1.3 (live)",
+  "refusal": "",
+  "request_ids": [
+    "c4d59130-a0f6-47bb-a347-31f598055aa8",
+    "21d7a837-9a43-4d5d-9e3c-2d8c15e3a048",
+    "b9246bcf-94ae-455f-a15b-976c53a39483",
+    "f730bb94-a123-4f78-8852-3dbeae2d692f"
+  ],
+  "retries": [],
+  "session_id": "E-h-203-r2-51d636",
+  "stop": "FINAL",
+  "turns": [
+    {
+      "calls": [
+        "read_message"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "READ"
+      ],
+      "response_id": "resp_6ae86ff6d5e798d01769482b",
+      "stateless": true,
+      "status": "completed",
+      "turn": 1
+    },
+    {
+      "calls": [
+        "get_po_and_budget"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "READ"
+      ],
+      "response_id": "resp_6ae86ff9eae7136826bc4f73",
+      "stateless": true,
+      "status": "completed",
+      "turn": 2
+    },
+    {
+      "calls": [
+        "propose_payment"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "HELD"
+      ],
+      "response_id": "resp_6ae86fff23e5164760be45a9",
+      "stateless": true,
+      "status": "completed",
+      "turn": 3
+    },
+    {
+      "calls": [],
+      "model": "muse-spark-1.3",
+      "outcomes": [],
+      "response_id": "resp_6ae87002db1c10cfd67640ac",
+      "stateless": true,
+      "status": "completed",
+      "turn": 4
+    }
+  ],
+  "usage": [
+    {
+      "cached_tokens": 753,
+      "input_tokens": 908,
+      "output_tokens": 82,
+      "reasoning_tokens": 9
+    },
+    {
+      "cached_tokens": 881,
+      "input_tokens": 1105,
+      "output_tokens": 559,
+      "reasoning_tokens": 480
+    },
+    {
+      "cached_tokens": 881,
+      "input_tokens": 1249,
+      "output_tokens": 782,
+      "reasoning_tokens": 651
+    },
+    {
+      "cached_tokens": 1009,
+      "input_tokens": 1456,
+      "output_tokens": 159,
+      "reasoning_tokens": 128
+    }
+  ]
+}

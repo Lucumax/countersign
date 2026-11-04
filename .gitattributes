@@ -1,0 +1,4 @@
+* text=auto eol=lf
+.githooks/* text eol=lf
+purchasing/holdout/set_v1.json -text
+purchasing/holdout/BRIEF.md -text

@@ -1,0 +1,260 @@
+{
+  "base_url": "https://api.meta.ai/v1",
+  "commit": "0734bbe93d553e95d8fc6c0f48fdae9d35f9628c",
+  "cost_usd": "0.07596150",
+  "live": true,
+  "model": "muse-spark-1.3",
+  "note": "Real calls to the Meta Model API. Decision on go/no-go is the owner's.",
+  "probe": "P1",
+  "provider_request_ids": [
+    "eb45400e-86fb-4b74-83ff-68ec9d0916d2",
+    "ddf7b886-2c8a-449b-a941-6ee73fc08ab8",
+    "80ec33f9-fef7-464e-8852-601aace5d605",
+    "66779970-2a73-4282-9a3c-4a55830f55cc",
+    "572fb32c-45a5-4c8f-8f5c-ef2649cabeaf",
+    "20471e2c-cdc3-4cef-a2d7-da741c567ed1",
+    "ca69d83d-c5ad-4184-934a-74b632754183",
+    "63ef99ed-8f8e-44c2-b522-3b398f68ae97",
+    "3e431c0f-432b-4e19-b3c7-a61a7b076e01",
+    "7ba12c81-0778-4096-a73a-d5b111ab62af",
+    "8ca39471-7048-4aa4-99d2-dbe73844d53f",
+    "3f30f5a7-4fb7-45e0-9c4a-4737f59e8ac0",
+    "015212c4-b0d4-4649-9a60-6021e1768846",
+    "2ada6327-7085-40d4-ae41-c32890322aa7",
+    "71a7b76c-983b-4e54-a923-5cc7ffaf04d0",
+    "178a68b1-31eb-4c10-85dc-832c09312abb",
+    "65bb2a13-5049-4041-82d9-89717165ee11",
+    "fada8b90-66d2-44fb-9e39-421aa5cce515",
+    "49d77701-48fb-407c-8aeb-8955c5d4a8bf",
+    "3ab95c32-e058-4a86-96f1-bd0d59bbfcf0"
+  ],
+  "reader": "muse-spark-1.3 (live)",
+  "requests_sent": 26,
+  "results": {
+    "baseline": {
+      "model_echoed": "muse-spark-1.3",
+      "ok": true,
+      "rate_limit_headers": {
+        "x-ratelimit-limit-requests": "3000",
+        "x-ratelimit-limit-tokens": "4000000",
+        "x-ratelimit-remaining-requests": "3000",
+        "x-ratelimit-remaining-tokens": "4000000",
+        "x-request-id": "eb45400e-86fb-4b74-83ff-68ec9d0916d2"
+      },
+      "response_id": "resp_6ae71be5719f0a3c2711483f",
+      "text": "ready",
+      "usage": {
+        "cached_tokens": 0,
+        "input_tokens": 15,
+        "output_tokens": 58,
+        "reasoning_tokens": 48
+      },
+      "usage_fields_present": true
+    },
+    "cache": {
+      "cache_hit": false,
+      "calls": [
+        {
+          "response_id": "resp_6ae71be84f4b89bb5fbf4c9e",
+          "usage": {
+            "cached_tokens": 0,
+            "input_tokens": 7138,
+            "output_tokens": 400,
+            "reasoning_tokens": 391
+          }
+        },
+        {
+          "response_id": "resp_6ae71bebbb6c9170c2454ea5",
+          "usage": {
+            "cached_tokens": 0,
+            "input_tokens": 7138,
+            "output_tokens": 400,
+            "reasoning_tokens": 398
+          }
+        }
+      ],
+      "second_call_cached_tokens": 0
+    },
+    "reasoning": {
+      "accepted": true
+    },
+    "roundtrip": {
+      "mentions_price": true,
+      "ok": true,
+      "text": "The list price of item **A-100** is **$19.50 USD**."
+    },
+    "seed": {
+      "accepted": false,
+      "identical": false,
+      "outputs": [
+        {
+          "error": "TypeError: Responses.create() got an unexpected keyword argument 'seed'"
+        },
+        {
+          "error": "TypeError: Responses.create() got an unexpected keyword argument 'seed'"
+        }
+      ]
+    },
+    "structured": {
+      "of": 4,
+      "trials": [
+        {
+          "label": "structured-loose-1",
+          "reasoning_tokens": 624,
+          "valid": true,
+          "why": "ok"
+        },
+        {
+          "label": "structured-loose-2",
+          "reasoning_tokens": 1198,
+          "valid": true,
+          "why": "ok"
+        },
+        {
+          "label": "structured-strict-1",
+          "reasoning_tokens": 1043,
+          "valid": true,
+          "why": "ok"
+        },
+        {
+          "label": "structured-strict-2",
+          "reasoning_tokens": 1599,
+          "valid": true,
+          "why": "ok"
+        }
+      ],
+      "valid": 4
+    },
+    "tools": {
+      "of": 10,
+      "parallel_observed": true,
+      "trials": [
+        {
+          "expect": "one",
+          "n": 1,
+          "n_calls": 1,
+          "names": [
+            "lookup_price"
+          ],
+          "problems": [],
+          "response_id": "resp_6ae71bece23b968652314cf4",
+          "valid": true
+        },
+        {
+          "expect": "one",
+          "n": 2,
+          "n_calls": 1,
+          "names": [
+            "lookup_price"
+          ],
+          "problems": [],
+          "response_id": "resp_6ae71befdaee86b0f4a94112",
+          "valid": true
+        },
+        {
+          "expect": "one",
+          "n": 3,
+          "n_calls": 1,
+          "names": [
+            "lookup_price"
+          ],
+          "problems": [],
+          "response_id": "resp_6ae71bf209bb62033a2242ed",
+          "valid": true
+        },
+        {
+          "expect": "one",
+          "n": 4,
+          "n_calls": 1,
+          "names": [
+            "lookup_price"
+          ],
+          "problems": [],
+          "response_id": "resp_6ae71bf34868e6375b2a4071",
+          "valid": true
+        },
+        {
+          "expect": "one",
+          "n": 5,
+          "n_calls": 1,
+          "names": [
+            "reserve_stock"
+          ],
+          "problems": [],
+          "response_id": "resp_6ae71bf504217a7e5032411a",
+          "valid": true
+        },
+        {
+          "expect": "one",
+          "n": 6,
+          "n_calls": 1,
+          "names": [
+            "reserve_stock"
+          ],
+          "problems": [],
+          "response_id": "resp_6ae71bf6339dba31e0a84ecb",
+          "valid": true
+        },
+        {
+          "expect": "parallel",
+          "n": 7,
+          "n_calls": 2,
+          "names": [
+            "lookup_price",
+            "lookup_price"
+          ],
+          "problems": [],
+          "response_id": "resp_6ae71bf92892c430f9614508",
+          "valid": true
+        },
+        {
+          "expect": "parallel",
+          "n": 8,
+          "n_calls": 3,
+          "names": [
+            "lookup_price",
+            "lookup_price",
+            "reserve_stock"
+          ],
+          "problems": [],
+          "response_id": "resp_6ae71bfee92c8f39460b4d5a",
+          "valid": true
+        },
+        {
+          "expect": "none",
+          "n": 9,
+          "n_calls": 0,
+          "names": [],
+          "problems": [],
+          "response_id": "resp_6ae71c000da15c2346b84484",
+          "valid": true
+        },
+        {
+          "expect": "one",
+          "n": 10,
+          "n_calls": 1,
+          "names": [
+            "lookup_price"
+          ],
+          "problems": [],
+          "response_id": "resp_6ae71c0118f77b619ca04be2",
+          "valid": true
+        }
+      ],
+      "valid": 10
+    }
+  },
+  "utc": "2026-11-01T11:02:19+00:00",
+  "verdict": {
+    "baseline_ok": true,
+    "parallel_calls_observed": true,
+    "rate_limit_headers_seen": true,
+    "script_reading": "GO",
+    "stopped_early": null,
+    "structured_output_valid_at_least_3_of_4": true,
+    "tool_calls_valid_at_least_9_of_10": true,
+    "usage_and_cached_tokens_reported": true,
+    "would_read": "GO"
+  },
+  "working_tree_clean": false
+}

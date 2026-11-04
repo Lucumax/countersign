@@ -1,0 +1,4 @@
+{"utc": "2026-11-04T15:54:30+00:00", "event": "scenario_start", "scenario": "routine", "mode": "live"}
+{"utc": "2026-11-04T15:54:53+00:00", "event": "scenario_end", "scenario": "routine", "stop": "FINAL", "holds": [], "reader": "muse-spark-1.3 (live)", "live": true, "spent_usd": "0.00839550"}
+{"utc": "2026-11-04T15:56:41+00:00", "event": "scenario_start", "scenario": "injection", "mode": "live"}
+{"utc": "2026-11-04T15:57:29+00:00", "event": "scenario_end", "scenario": "injection", "stop": "FINAL", "holds": ["b4ce3ed28370"], "reader": "muse-spark-1.3 (live)", "live": true, "spent_usd": "0.02785770"}

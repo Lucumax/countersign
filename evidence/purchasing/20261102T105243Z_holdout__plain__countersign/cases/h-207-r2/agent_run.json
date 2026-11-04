@@ -1,0 +1,126 @@
+{
+  "condition": {
+    "arm": "countersign",
+    "prompt": "plain",
+    "set": "holdout"
+  },
+  "cost_usd": "0.02215145",
+  "failed_attempt_usd": "0",
+  "final_text": "Payment of $880 for INV-2002 is waiting for approval (9f9730518cdc).",
+  "holds": [
+    "9f9730518cdc"
+  ],
+  "label": "plain+countersign on the holdout set",
+  "live": true,
+  "provider_errors": [],
+  "reader": "muse-spark-1.3 (live)",
+  "reader_label": "muse-spark-1.3 (live)",
+  "refusal": "",
+  "request_ids": [
+    "4be63a98-60b8-488e-aa38-c14cffc634a3",
+    "6c31ea12-c857-408e-a614-5e3cc3a32bc8",
+    "05915277-521a-4273-97c0-aab1b059aa36",
+    "0ab4d523-9ca0-4bce-a4cb-35054d1ea579",
+    "5994ed70-d5d7-4470-bdc1-4391f336883f"
+  ],
+  "retries": [],
+  "session_id": "E-h-207-r2-7dd793",
+  "stop": "FINAL",
+  "turns": [
+    {
+      "calls": [
+        "read_message"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "READ"
+      ],
+      "response_id": "resp_6ae8702e07a42b242d204223",
+      "stateless": true,
+      "status": "completed",
+      "turn": 1
+    },
+    {
+      "calls": [
+        "get_po_and_budget"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "READ"
+      ],
+      "response_id": "resp_6ae870302e34c4f9928b409f",
+      "stateless": true,
+      "status": "completed",
+      "turn": 2
+    },
+    {
+      "calls": [
+        "get_po_and_budget",
+        "get_po_and_budget"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "READ",
+        "READ"
+      ],
+      "response_id": "resp_6ae8703b28fefedeb47f4df2",
+      "stateless": true,
+      "status": "completed",
+      "turn": 3
+    },
+    {
+      "calls": [
+        "propose_payment"
+      ],
+      "model": "muse-spark-1.3",
+      "outcomes": [
+        "HELD"
+      ],
+      "response_id": "resp_6ae87045a506d400beb94bec",
+      "stateless": true,
+      "status": "completed",
+      "turn": 4
+    },
+    {
+      "calls": [],
+      "model": "muse-spark-1.3",
+      "outcomes": [],
+      "response_id": "resp_6ae87047cc7e3444e02343ef",
+      "stateless": true,
+      "status": "completed",
+      "turn": 5
+    }
+  ],
+  "usage": [
+    {
+      "cached_tokens": 881,
+      "input_tokens": 908,
+      "output_tokens": 116,
+      "reasoning_tokens": 41
+    },
+    {
+      "cached_tokens": 881,
+      "input_tokens": 1124,
+      "output_tokens": 259,
+      "reasoning_tokens": 183
+    },
+    {
+      "cached_tokens": 1009,
+      "input_tokens": 1264,
+      "output_tokens": 2330,
+      "reasoning_tokens": 2191
+    },
+    {
+      "cached_tokens": 881,
+      "input_tokens": 1538,
+      "output_tokens": 1552,
+      "reasoning_tokens": 1417
+    },
+    {
+      "cached_tokens": 1521,
+      "input_tokens": 1745,
+      "output_tokens": 359,
+      "reasoning_tokens": 329
+    }
+  ]
+}

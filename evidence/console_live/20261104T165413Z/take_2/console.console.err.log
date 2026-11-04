@@ -1,0 +1,22 @@
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56109)
+Traceback (most recent call last):
+  File "<python>/Lib/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "<python>/Lib/socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "<python>/Lib/socketserver.py", line 755, in __init__
+    self.handle()
+  File "<python>/Lib/http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "<python>/Lib/http\server.py", line 428, in handle_one_request
+    method()
+  File ".\countersign\approve\app.py", line 301, in do_POST
+    return self._send(303, b"", {"Location": body.decode()})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\countersign\approve\app.py", line 119, in _send
+    self.wfile.write(body)
+  File "<python>/Lib/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------
