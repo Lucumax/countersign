@@ -1,5 +1,7 @@
 # Countersign
 
+> **Status:** Entry to the Meta Global AI Developer Hackathon, November 2026. Not placed. Archived and read-only; it uses sandbox money only.
+
 **The agent prepares payments. A person releases them.**
 
 Countersign is an open-source (MIT) safety layer for an AI agent that pays supplier invoices. The agent, running on Meta's Muse Spark, reads supplier email and prepares payments; once it has read an outside message, every payment it proposes waits until a person approves that exact payment in an approval console. A budget the person approved beforehand still bounds everything, and every decision is written to a tamper-evident receipt log. The user is illustrative: Jordan, who runs finance at a small packaging plant. Sandbox money, synthetic suppliers.
